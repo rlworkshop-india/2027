@@ -7,26 +7,31 @@ pagetitle: "Speakers – Reinforcement Learning Workshop 2027"
 ## Tutorial speakers
 
 ::: {.speaker-grid}
-::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">RN</div>
-### Rishikesh Narayanan
-Indian Institute of Science, Bengaluru
-:::
+
 ::: {.speaker-card}
 <div class="speaker-avatar" aria-hidden="true">AD</div>
 ### Ashesh Dhawale
 Indian Institute of Science, Bengaluru
 :::
+
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">GT</div>
-### Gugan Thoppe
+<div class="speaker-avatar" aria-hidden="true">RN</div>
+### Rishikesh Narayanan
 Indian Institute of Science, Bengaluru
 :::
+
 ::: {.speaker-card}
 <div class="speaker-avatar" aria-hidden="true">RP</div>
 ### Ravi Prakash
 Indian Institute of Science, Bengaluru
 :::
+
+::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">GT</div>
+### Gugan Thoppe
+Indian Institute of Science, Bengaluru
+:::
+
 :::
 
 ## Invited research speakers
