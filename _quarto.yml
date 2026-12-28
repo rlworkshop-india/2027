@@ -21,8 +21,8 @@ website:
       - href: index.qmd#organizers
         text: Organizers
     right:
-      - text: "Past Editions"
-        href: "https://events.csa.iisc.ac.in/rlworkshop2026/"
+     - text: "Previous Editions"
+       href: index.qmd#previous-editions
   page-footer:
     left: "Reinforcement Learning Workshop 2027"
     right: "Hosted by CSA, IISc, Bengaluru"
