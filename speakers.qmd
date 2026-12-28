@@ -10,25 +10,33 @@ pagetitle: "Speakers – Reinforcement Learning Workshop 2027"
 
 ::: {.speaker-card}
 ![](images/speakers/ashesh-dhawale.jpg){.speaker-photo}
+
 ### Ashesh Dhawale
+
 Indian Institute of Science, Bengaluru
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/rishikesh-narayanan.png){.speaker-photo}
+
 ### Rishikesh Narayanan
+
 Indian Institute of Science, Bengaluru
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/ravi-prakash.png){.speaker-photo}
+
 ### Ravi Prakash
+
 Indian Institute of Science, Bengaluru
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/gugan-thoppe.jpg){.speaker-photo}
+
 ### Gugan Thoppe
+
 Indian Institute of Science, Bengaluru
 :::
 
