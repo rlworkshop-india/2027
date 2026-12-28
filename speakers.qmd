@@ -48,13 +48,17 @@ Indian Institute of Science, Bengaluru
 
 ::: {.speaker-card}
 ![](images/speakers/stefano-albrecht.jpg){.speaker-photo}
+
 ### Stefano Albrecht
+
 NTU, Singapore
 :::
 
 ::: {.speaker-card}
-![](images/speakers/amrit-singh-bedi.png){.speaker-photo}
+![](images/speakers/amrit-singh-bedi.webp){.speaker-photo}
+
 ### Amrit Singh Bedi
+
 University of Central Florida, USA
 
 *Virtual participation*
@@ -62,97 +66,129 @@ University of Central Florida, USA
 
 ::: {.speaker-card}
 ![](images/speakers/shubhendu-bhasin.png){.speaker-photo}
+
 ### Shubhendu Bhasin
+
 IIT Delhi, India
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/vivek-borkar.png){.speaker-photo}
+
 ### Vivek Borkar
+
 IIT Bombay, India
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/sarath-chandar.jpg){.speaker-photo}
+
 ### Sarath Chandar
+
 Mila, Canada
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/ankit-gupta.png){.speaker-photo}
+
 ### Ankit Gupta
+
 IIT Hyderabad, India
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/rahul-jain.png){.speaker-photo}
+
 ### Rahul Jain
+
 University of Southern California, USA
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/subbarao-kambhampati.jpg){.speaker-photo}
+
 ### Subbarao Kambhampati
+
 Arizona State University, USA
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/prashanth-la.jpg){.speaker-photo}
+
 ### Prashanth L. A.
+
 IIT Madras, India
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/kfir-levy.png){.speaker-photo}
+
 ### Kfir Levy
+
 Technion, Israel
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/debmalya-mandal.jpg){.speaker-photo}
+
 ### Debmalya Mandal
+
 University of Warwick, UK
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/krishna-pillutla.jpg){.speaker-photo}
+
 ### Krishna Pillutla
+
 IIT Madras, India
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/arunselvan-ramaswamy.jpeg){.speaker-photo}
+
 ### Arunselvan Ramaswamy
+
 IIT Bombay, India
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/matthijs-spaan.png){.speaker-photo}
+
 ### Matthijs Spaan
+
 TU Delft, Netherlands
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/maxim-sviridenko.jpg){.speaker-photo}
+
 ### Maxim Sviridenko
+
 InMobi, USA
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/dootika-vats.jpg){.speaker-photo}
+
 ### Dootika Vats
+
 IIT Kanpur, India
 :::
 
 ::: {.speaker-card}
 ![](images/speakers/m-vidyasagar.jpg){.speaker-photo}
+
 ### M. Vidyasagar
+
 IIT Hyderabad, India
 :::
 
 ::: {.speaker-card}
 <div class="speaker-avatar" aria-hidden="true">W</div>
+
 ### Walmart speaker
+
 Walmart
 
 *Name to be announced*
