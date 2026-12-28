@@ -89,6 +89,12 @@ Arizona State University, USA
 :::
 
 ::: {.speaker-card}
+![](images/speakers/prashanth-la.jpg){.speaker-photo}
+### Prashanth L. A.
+IIT Madras, India
+:::
+
+::: {.speaker-card}
 ![](images/speakers/kfir-levy.png){.speaker-photo}
 ### Kfir Levy
 Technion, Israel
@@ -103,12 +109,6 @@ University of Warwick, UK
 ::: {.speaker-card}
 ![](images/speakers/krishna-pillutla.jpg){.speaker-photo}
 ### Krishna Pillutla
-IIT Madras, India
-:::
-
-::: {.speaker-card}
-![](images/speakers/prashanth-la.jpg){.speaker-photo}
-### Prashanth L. A.
 IIT Madras, India
 :::
 
