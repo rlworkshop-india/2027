@@ -79,7 +79,7 @@ Faculty Hall, Indian Institute of Science (IISc), Bengaluru – 560012, Karnatak
 
 ::::
 
-### Organizing Team
+### Administrative and Technical Team
 
 :::: {.speaker-grid .team-grid}
 
@@ -109,5 +109,10 @@ Department of Computer Science and Automation, IISc, Bengaluru.
 
 [rlworkshop.iisc@gmail.com](mailto:rlworkshop.iisc@gmail.com)
 
-[Previous edition (2026)](https://events.csa.iisc.ac.in/rlworkshop2026/)
+## Previous Editions {#previous-editions}
+
+- [2026 — Third Edition](https://events.csa.iisc.ac.in/rlworkshop2026/) · 15–18 January 2026
+- [2025 — Second Edition](https://events.csa.iisc.ac.in/rlworkshop2025/) · 23–25 January 2025
+- [2024 — First Edition](https://events.csa.iisc.ac.in/rlworkshop/speaker.html) · 26–28 February 2024
+
 :::
