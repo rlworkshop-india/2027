@@ -158,8 +158,6 @@ Walmart
 *Name to be announced*
 :::
 
-::::
-
 ## Tutorial speakers
 
 :::: {.speaker-grid}
@@ -195,3 +193,5 @@ Indian Institute of Science, Bengaluru
 
 Indian Institute of Science, Bengaluru
 :::
+
+::::
