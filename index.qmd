@@ -107,7 +107,7 @@ Department of Computer Science and Automation, IISc, Bengaluru.
 
 ## Contact
 
-[gthoppe@iisc.ac.in](mailto:gthoppe@iisc.ac.in)
+[rlworkshop.iisc@gmail.com](mailto:rlworkshop.iisc@gmail.com)
 
 [Previous edition (2026)](https://events.csa.iisc.ac.in/rlworkshop2026/)
 :::
