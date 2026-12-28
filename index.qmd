@@ -61,7 +61,50 @@ Faculty Hall, Indian Institute of Science (IISc), Bengaluru – 560012, Karnatak
 
 ## Organizers {#organizers}
 
-Prof. Shalabh Bhatnagar and Prof. Gugan C. M. Thoppe  
+:::: {.speaker-grid .organizer-grid}
+
+::: {.speaker-card}
+![](images/organizers/shalabh-bhatnagar.png){.speaker-photo}
+
+### Prof. Shalabh Bhatnagar
+
+Faculty Organizer
+:::
+
+::: {.speaker-card}
+![](images/speakers/gugan-thoppe.jpg){.speaker-photo}
+
+### Prof. Gugan C. M. Thoppe
+
+Faculty Organizer
+:::
+
+::: {.speaker-card}
+![](images/organizers/kushael-a.jpg){.speaker-photo}
+
+### Kushael A
+
+Organizing Team
+:::
+
+::: {.speaker-card}
+![](images/organizers/akshay-nath.jpg){.speaker-photo}
+
+### Akshay Nath
+
+Organizing Team
+:::
+
+::: {.speaker-card}
+![](images/organizers/sanjay-m.jpg){.speaker-photo}
+
+### Sanjay M
+
+Organizing Team
+:::
+
+::::
+
 Department of Computer Science and Automation, IISc, Bengaluru.
 
 ## Contact
