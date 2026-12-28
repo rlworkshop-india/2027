@@ -4,8 +4,6 @@ pagetitle: "Speakers – Reinforcement Learning Workshop 2027"
 
 # Speakers
 
-::::
-
 ## Main workshop speakers
 
 :::: {.speaker-grid}
@@ -157,6 +155,8 @@ Walmart
 
 *Name to be announced*
 :::
+
+::::
 
 ## Tutorial speakers
 
