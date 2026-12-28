@@ -36,9 +36,14 @@ Indian Institute of Science, Bengaluru
 
 ## Invited research speakers
 
-The following researchers have been invited to contribute to the workshop. Participation and talk details are subject to confirmation.
+:::: {.speaker-grid}
 
-::: {.speaker-grid}
+::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">SA</div>
+### Stefano V. Albrecht
+NTU, Singapore
+:::
+
 ::: {.speaker-card}
 <div class="speaker-avatar" aria-hidden="true">ASB</div>
 ### Amrit Singh Bedi
@@ -48,27 +53,45 @@ University of Central Florida, USA
 :::
 
 ::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">SB</div>
+### Shubhendu Bhasin
+IIT Delhi, India
+:::
+
+::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">VB</div>
+### Vivek Borkar
+IIT Bombay, India
+:::
+
+::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">SC</div>
+### Sarath Chandar
+Mila, Canada
+:::
+
+::: {.speaker-card}
 <div class="speaker-avatar" aria-hidden="true">AG</div>
 ### Ankit Gupta
 IIT Hyderabad, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">AR</div>
-### Arunselvan Ramaswamy
-IIT Bombay, India
+<div class="speaker-avatar" aria-hidden="true">RJ</div>
+### Rahul Jain
+University of Southern California, USA
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">DM</div>
-### Debmalya Mandal
-University of Warwick, UK
+<div class="speaker-avatar" aria-hidden="true">SK</div>
+### Subbarao Kambhampati
+Arizona State University, USA
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">DV</div>
-### Dootika Vats
-IIT Kanpur, India
+<div class="speaker-avatar" aria-hidden="true">PLA</div>
+### Prashanth L. A.
+IIT Madras, India
 :::
 
 ::: {.speaker-card}
@@ -78,15 +101,21 @@ Technion, Israel
 :::
 
 ::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">DM</div>
+### Debmalya Mandal
+University of Warwick, UK
+:::
+
+::: {.speaker-card}
 <div class="speaker-avatar" aria-hidden="true">KP</div>
 ### Krishna Pillutla
 IIT Madras, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">MV</div>
-### M. Vidyasagar
-IIT Hyderabad, India
+<div class="speaker-avatar" aria-hidden="true">AR</div>
+### Arunselvan Ramaswamy
+IIT Bombay, India
 :::
 
 ::: {.speaker-card}
@@ -102,45 +131,15 @@ InMobi, USA
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">PLA</div>
-### Prashanth L. A.
-IIT Madras, India
+<div class="speaker-avatar" aria-hidden="true">DV</div>
+### Dootika Vats
+IIT Kanpur, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">RJ</div>
-### Rahul Jain
-University of Southern California, USA
-:::
-
-::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">SC</div>
-### Sarath Chandar
-Mila, Canada
-:::
-
-::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">SB</div>
-### Shubhendu Bhasin
-IIT Delhi, India
-:::
-
-::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">SA</div>
-### Stefano Albrecht
-NTU, Singapore
-:::
-
-::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">SK</div>
-### Subbarao Kambhampati
-Arizona State University, USA
-:::
-
-::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">VB</div>
-### Vivek Borkar
-IIT Bombay, India
+<div class="speaker-avatar" aria-hidden="true">MV</div>
+### M. Vidyasagar
+IIT Hyderabad, India
 :::
 
 ::: {.speaker-card}
@@ -150,7 +149,8 @@ Walmart
 
 *Name to be announced*
 :::
-:::
+
+::::
 
 
 <!-- STUDENT EDITORS: Update the speaker-card divs as confirmations arrive and remove any invitees who decline.
