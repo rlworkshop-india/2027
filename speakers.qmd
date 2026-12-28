@@ -6,46 +6,46 @@ pagetitle: "Speakers – Reinforcement Learning Workshop 2027"
 
 ## Tutorial speakers
 
-::: {.speaker-grid}
+:::: {.speaker-grid}
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">AD</div>
+![](images/speakers/ashesh-dhawale.jpg){.speaker-photo}
 ### Ashesh Dhawale
 Indian Institute of Science, Bengaluru
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">RN</div>
+![](images/speakers/rishikesh-narayanan.png){.speaker-photo}
 ### Rishikesh Narayanan
 Indian Institute of Science, Bengaluru
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">RP</div>
+![](images/speakers/ravi-prakash.png){.speaker-photo}
 ### Ravi Prakash
 Indian Institute of Science, Bengaluru
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">GT</div>
+![](images/speakers/gugan-thoppe.jpg){.speaker-photo}
 ### Gugan Thoppe
 Indian Institute of Science, Bengaluru
 :::
 
-:::
+::::
 
 ## Invited research speakers
 
 :::: {.speaker-grid}
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">SA</div>
-### Stefano V. Albrecht
+![](images/speakers/stefano-albrecht.jpg){.speaker-photo}
+### Stefano Albrecht
 NTU, Singapore
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">ASB</div>
+![](images/speakers/amrit-singh-bedi.png){.speaker-photo}
 ### Amrit Singh Bedi
 University of Central Florida, USA
 
@@ -53,91 +53,91 @@ University of Central Florida, USA
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">SB</div>
+![](images/speakers/shubhendu-bhasin.png){.speaker-photo}
 ### Shubhendu Bhasin
 IIT Delhi, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">VB</div>
+![](images/speakers/vivek-borkar.png){.speaker-photo}
 ### Vivek Borkar
 IIT Bombay, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">SC</div>
+![](images/speakers/sarath-chandar.jpg){.speaker-photo}
 ### Sarath Chandar
 Mila, Canada
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">AG</div>
+![](images/speakers/ankit-gupta.png){.speaker-photo}
 ### Ankit Gupta
 IIT Hyderabad, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">RJ</div>
+![](images/speakers/rahul-jain.png){.speaker-photo}
 ### Rahul Jain
 University of Southern California, USA
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">SK</div>
+![](images/speakers/subbarao-kambhampati.jpg){.speaker-photo}
 ### Subbarao Kambhampati
 Arizona State University, USA
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">PLA</div>
-### Prashanth L. A.
-IIT Madras, India
-:::
-
-::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">KL</div>
+![](images/speakers/kfir-levy.png){.speaker-photo}
 ### Kfir Levy
 Technion, Israel
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">DM</div>
+![](images/speakers/debmalya-mandal.jpg){.speaker-photo}
 ### Debmalya Mandal
 University of Warwick, UK
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">KP</div>
+![](images/speakers/krishna-pillutla.jpg){.speaker-photo}
 ### Krishna Pillutla
 IIT Madras, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">AR</div>
+![](images/speakers/prashanth-la.jpg){.speaker-photo}
+### Prashanth L. A.
+IIT Madras, India
+:::
+
+::: {.speaker-card}
+![](images/speakers/arunselvan-ramaswamy.jpeg){.speaker-photo}
 ### Arunselvan Ramaswamy
 IIT Bombay, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">MS</div>
+![](images/speakers/matthijs-spaan.png){.speaker-photo}
 ### Matthijs Spaan
 TU Delft, Netherlands
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">MS</div>
+![](images/speakers/maxim-sviridenko.jpg){.speaker-photo}
 ### Maxim Sviridenko
 InMobi, USA
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">DV</div>
+![](images/speakers/dootika-vats.jpg){.speaker-photo}
 ### Dootika Vats
 IIT Kanpur, India
 :::
 
 ::: {.speaker-card}
-<div class="speaker-avatar" aria-hidden="true">MV</div>
+![](images/speakers/m-vidyasagar.jpg){.speaker-photo}
 ### M. Vidyasagar
 IIT Hyderabad, India
 :::
@@ -151,24 +151,3 @@ Walmart
 :::
 
 ::::
-
-
-<!-- STUDENT EDITORS: Update the speaker-card divs as confirmations arrive and remove any invitees who decline.
-The current invited list is provisional until participation is confirmed.
-Use professional photos with permission; crop them consistently.
-Include current affiliation, homepage link and confirmed talk title.
-Keep the initials avatar until a photo is available. Do not display sensitive
-delegate information.
-
-Example card (copy and customize inside a speaker-grid):
-
-::: {.speaker-card}
-![Professional photograph of Speaker Name](images/speaker.jpg){.speaker-photo}
-### [Speaker Name](https://institutional-homepage.example)
-Institution, Country
-
-**Talk:** Title to be announced
-:::
-
-Use a new speaker-grid div if grouping speakers by session.
--->
