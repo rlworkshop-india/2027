@@ -4,42 +4,6 @@ pagetitle: "Speakers – Reinforcement Learning Workshop 2027"
 
 # Speakers
 
-## Tutorial speakers
-
-:::: {.speaker-grid}
-
-::: {.speaker-card}
-![](images/speakers/ashesh-dhawale.jpg){.speaker-photo}
-
-### [Ashesh Dhawale](https://dhawale-lab.github.io/members/ashesh-dhawale.html)
-
-Indian Institute of Science, Bengaluru
-:::
-
-::: {.speaker-card}
-![](images/speakers/rishikesh-narayanan.png){.speaker-photo}
-
-### [Rishikesh Narayanan](https://mbu.iisc.ac.in/~rngrp/)
-
-Indian Institute of Science, Bengaluru
-:::
-
-::: {.speaker-card}
-![](images/speakers/ravi-prakash.png){.speaker-photo}
-
-### [Ravi Prakash](https://hiro.cps.iisc.ac.in/people/drraviprakash/)
-
-Indian Institute of Science, Bengaluru
-:::
-
-::: {.speaker-card}
-![](images/speakers/gugan-thoppe.jpg){.speaker-photo}
-
-### [Gugan Thoppe](https://sites.google.com/site/gugancth/)
-
-Indian Institute of Science, Bengaluru
-:::
-
 ::::
 
 ## Main workshop speakers
@@ -195,3 +159,39 @@ Walmart
 :::
 
 ::::
+
+## Tutorial speakers
+
+:::: {.speaker-grid}
+
+::: {.speaker-card}
+![](images/speakers/ashesh-dhawale.jpg){.speaker-photo}
+
+### [Ashesh Dhawale](https://dhawale-lab.github.io/members/ashesh-dhawale.html)
+
+Indian Institute of Science, Bengaluru
+:::
+
+::: {.speaker-card}
+![](images/speakers/rishikesh-narayanan.png){.speaker-photo}
+
+### [Rishikesh Narayanan](https://mbu.iisc.ac.in/~rngrp/)
+
+Indian Institute of Science, Bengaluru
+:::
+
+::: {.speaker-card}
+![](images/speakers/ravi-prakash.png){.speaker-photo}
+
+### [Ravi Prakash](https://hiro.cps.iisc.ac.in/people/drraviprakash/)
+
+Indian Institute of Science, Bengaluru
+:::
+
+::: {.speaker-card}
+![](images/speakers/gugan-thoppe.jpg){.speaker-photo}
+
+### [Gugan Thoppe](https://sites.google.com/site/gugancth/)
+
+Indian Institute of Science, Bengaluru
+:::
