@@ -1,0 +1,54 @@
+---
+pagetitle: "Speakers – Reinforcement Learning Workshop 2027"
+---
+
+# Speakers
+
+## Tutorial speakers
+
+::: {.speaker-grid}
+::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">RN</div>
+### Rishikesh Narayanan
+Indian Institute of Science, Bengaluru
+:::
+::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">AD</div>
+### Ashesh Dhawale
+Indian Institute of Science, Bengaluru
+:::
+::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">GT</div>
+### Gugan Thoppe
+Indian Institute of Science, Bengaluru
+:::
+::: {.speaker-card}
+<div class="speaker-avatar" aria-hidden="true">RP</div>
+### Ravi Prakash
+Indian Institute of Science, Bengaluru
+:::
+:::
+
+## Invited research speakers
+
+The speaker profiles and talk titles will be announced as details are finalized.
+
+<!-- STUDENT EDITORS: Replace the announcement with a grid of speaker-card divs.
+List only speakers whose participation has been confirmed for public announcement.
+Use professional photos with permission; crop them consistently.
+Include current affiliation, homepage link and confirmed talk title.
+Keep the initials avatar until a photo is available. Do not display sensitive
+delegate information.
+
+Example card (copy and customize inside a speaker-grid):
+
+::: {.speaker-card}
+![Professional photograph of Speaker Name](images/speaker.jpg){.speaker-photo}
+### [Speaker Name](https://institutional-homepage.example)
+Institution, Country
+
+**Talk:** Title to be announced
+:::
+
+Use a new speaker-grid div if grouping speakers by session.
+-->

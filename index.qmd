@@ -1,0 +1,72 @@
+---
+pagetitle: "Reinforcement Learning Workshop 2027 (Fourth Edition)"
+---
+
+```{=html}
+<section class="rl-hero" aria-labelledby="workshop-title">
+  <div class="rl-hero-inner">
+    <p class="rl-edition">Fourth Edition</p>
+    <h1 id="workshop-title">Reinforcement Learning<br>Workshop 2027</h1>
+    <div class="rl-rule" aria-hidden="true"></div>
+    <p class="rl-date">4–10 March 2027</p>
+    <p class="rl-location">Faculty Hall · Indian Institute of Science (IISc)<br>Bengaluru, Karnataka, India</p>
+    <p class="rl-host">Hosted by the Department of Computer Science and Automation, IISc</p>
+    <p class="rl-support">Supported by a Walmart CSR grant</p>
+  </div>
+</section>
+```
+
+::: {.rl-content}
+## About the workshop
+
+The fourth edition of the annual Reinforcement Learning Workshop brings together students and researchers to explore the mathematical foundations, recent advances, and applications of reinforcement learning. The programme combines tutorials with invited research talks by national and international experts.
+
+## Tentative programme {#programme}
+
+::: {.rl-programme}
+::: {.rl-day}
+**4–6 March**
+
+### Tutorials
+
+Risk-Sensitive Reinforcement Learning, Human Intelligence, and Robotics.
+:::
+
+::: {.rl-day .rl-break}
+**7 March**
+
+### Break
+
+No technical sessions.
+:::
+
+::: {.rl-day}
+**8–10 March**
+
+### Main workshop
+
+Invited research talks by national and international experts.
+:::
+:::
+
+The detailed technical programme is under preparation.
+
+## Registration {#registration}
+
+Registration details will be announced once finalized.
+
+## Venue {#venue}
+
+Faculty Hall, Indian Institute of Science (IISc), Bengaluru – 560012, Karnataka, India.
+
+## Organizers {#organizers}
+
+Prof. Shalabh Bhatnagar and Prof. Gugan C. M. Thoppe  
+Department of Computer Science and Automation, IISc, Bengaluru.
+
+## Contact
+
+[gthoppe@iisc.ac.in](mailto:gthoppe@iisc.ac.in)
+
+[Previous edition (2026)](https://events.csa.iisc.ac.in/rlworkshop2026/)
+:::

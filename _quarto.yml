@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "RL Workshop 2027"
+  navbar:
+    background: "#ffffff"
+    foreground: "#14334b"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: speakers.qmd
+        text: Speakers
+      - href: index.qmd#programme
+        text: Programme
+      - href: index.qmd#registration
+        text: Registration
+      - href: index.qmd#venue
+        text: Venue
+      - href: index.qmd#organizers
+        text: Organizers
+    right:
+      - text: "Past Editions"
+        href: "https://events.csa.iisc.ac.in/rlworkshop2026/"
+  page-footer:
+    left: "Reinforcement Learning Workshop 2027"
+    right: "Hosted by CSA, IISc, Bengaluru"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full
+    title-block-banner: false
