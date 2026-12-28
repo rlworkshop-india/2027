@@ -11,7 +11,7 @@ pagetitle: "Speakers – Reinforcement Learning Workshop 2027"
 ::: {.speaker-card}
 ![](images/speakers/ashesh-dhawale.jpg){.speaker-photo}
 
-### Ashesh Dhawale
+### [Ashesh Dhawale](https://dhawale-lab.github.io/members/ashesh-dhawale.html)
 
 Indian Institute of Science, Bengaluru
 :::
@@ -19,7 +19,7 @@ Indian Institute of Science, Bengaluru
 ::: {.speaker-card}
 ![](images/speakers/rishikesh-narayanan.png){.speaker-photo}
 
-### Rishikesh Narayanan
+### [Rishikesh Narayanan](https://mbu.iisc.ac.in/~rngrp/)
 
 Indian Institute of Science, Bengaluru
 :::
@@ -27,7 +27,7 @@ Indian Institute of Science, Bengaluru
 ::: {.speaker-card}
 ![](images/speakers/ravi-prakash.png){.speaker-photo}
 
-### Ravi Prakash
+### [Ravi Prakash](https://hiro.cps.iisc.ac.in/people/drraviprakash/)
 
 Indian Institute of Science, Bengaluru
 :::
@@ -35,7 +35,7 @@ Indian Institute of Science, Bengaluru
 ::: {.speaker-card}
 ![](images/speakers/gugan-thoppe.jpg){.speaker-photo}
 
-### Gugan Thoppe
+### [Gugan Thoppe](https://sites.google.com/site/gugancth/)
 
 Indian Institute of Science, Bengaluru
 :::
@@ -49,7 +49,7 @@ Indian Institute of Science, Bengaluru
 ::: {.speaker-card}
 ![](images/speakers/stefano-albrecht.jpg){.speaker-photo}
 
-### Stefano Albrecht
+### [Stefano Albrecht](https://agents-lab.org/stefano-albrecht/)
 
 NTU, Singapore
 :::
@@ -57,7 +57,7 @@ NTU, Singapore
 ::: {.speaker-card}
 ![](images/speakers/amrit-singh-bedi.webp){.speaker-photo}
 
-### Amrit Singh Bedi
+### [Amrit Singh Bedi](https://amrit-singh-bedi.github.io/)
 
 University of Central Florida, USA
 
@@ -67,7 +67,7 @@ University of Central Florida, USA
 ::: {.speaker-card}
 ![](images/speakers/shubhendu-bhasin.png){.speaker-photo}
 
-### Shubhendu Bhasin
+### [Shubhendu Bhasin](https://web.iitd.ac.in/~sbhasin/)
 
 IIT Delhi, India
 :::
@@ -75,7 +75,7 @@ IIT Delhi, India
 ::: {.speaker-card}
 ![](images/speakers/vivek-borkar.png){.speaker-photo}
 
-### Vivek Borkar
+### [Vivek Borkar](https://www.ee.iitb.ac.in/people/faculty/vivek-shripad-borkar/)
 
 IIT Bombay, India
 :::
@@ -83,7 +83,7 @@ IIT Bombay, India
 ::: {.speaker-card}
 ![](images/speakers/sarath-chandar.jpg){.speaker-photo}
 
-### Sarath Chandar
+### [Sarath Chandar](https://www.sarathchandar.in/)
 
 Mila, Canada
 :::
@@ -91,7 +91,7 @@ Mila, Canada
 ::: {.speaker-card}
 ![](images/speakers/ankit-gupta.png){.speaker-photo}
 
-### Ankit Gupta
+### [Ankit Gupta](https://people.iith.ac.in/ankit.gupta/index.html)
 
 IIT Hyderabad, India
 :::
@@ -99,7 +99,7 @@ IIT Hyderabad, India
 ::: {.speaker-card}
 ![](images/speakers/rahul-jain.png){.speaker-photo}
 
-### Rahul Jain
+### [Rahul Jain](https://www.rahuljain.net/home)
 
 University of Southern California, USA
 :::
@@ -107,7 +107,7 @@ University of Southern California, USA
 ::: {.speaker-card}
 ![](images/speakers/subbarao-kambhampati.jpg){.speaker-photo}
 
-### Subbarao Kambhampati
+### [Subbarao Kambhampati](https://rakaposhi.eas.asu.edu/rao.html)
 
 Arizona State University, USA
 :::
@@ -115,7 +115,7 @@ Arizona State University, USA
 ::: {.speaker-card}
 ![](images/speakers/prashanth-la.jpg){.speaker-photo}
 
-### Prashanth L. A.
+### [Prashanth L. A.](https://cse.iitm.ac.in/~prashla/)
 
 IIT Madras, India
 :::
@@ -123,7 +123,7 @@ IIT Madras, India
 ::: {.speaker-card}
 ![](images/speakers/kfir-levy.png){.speaker-photo}
 
-### Kfir Levy
+### [Kfir Levy](https://kfiryehud.wixsite.com/kfir-y-levy)
 
 Technion, Israel
 :::
@@ -131,7 +131,7 @@ Technion, Israel
 ::: {.speaker-card}
 ![](images/speakers/debmalya-mandal.jpg){.speaker-photo}
 
-### Debmalya Mandal
+### [Debmalya Mandal](https://debmandal.github.io/)
 
 University of Warwick, UK
 :::
@@ -139,7 +139,7 @@ University of Warwick, UK
 ::: {.speaker-card}
 ![](images/speakers/krishna-pillutla.jpg){.speaker-photo}
 
-### Krishna Pillutla
+### [Krishna Pillutla](https://krishnap25.github.io/)
 
 IIT Madras, India
 :::
@@ -147,7 +147,7 @@ IIT Madras, India
 ::: {.speaker-card}
 ![](images/speakers/arunselvan-ramaswamy.jpeg){.speaker-photo}
 
-### Arunselvan Ramaswamy
+### [Arunselvan Ramaswamy](https://aruniitb.wordpress.com/)
 
 IIT Bombay, India
 :::
@@ -155,7 +155,7 @@ IIT Bombay, India
 ::: {.speaker-card}
 ![](images/speakers/matthijs-spaan.png){.speaker-photo}
 
-### Matthijs Spaan
+### [Matthijs Spaan](https://www.tudelft.nl/en/staff/m.t.j.spaan/)
 
 TU Delft, Netherlands
 :::
@@ -163,7 +163,7 @@ TU Delft, Netherlands
 ::: {.speaker-card}
 ![](images/speakers/maxim-sviridenko.jpg){.speaker-photo}
 
-### Maxim Sviridenko
+### [Maxim Sviridenko](https://www.linkedin.com/in/maxim-sviridenko-44822991)
 
 InMobi, USA
 :::
@@ -171,7 +171,7 @@ InMobi, USA
 ::: {.speaker-card}
 ![](images/speakers/dootika-vats.jpg){.speaker-photo}
 
-### Dootika Vats
+### [Dootika Vats](https://dvats.github.io/)
 
 IIT Kanpur, India
 :::
@@ -179,7 +179,7 @@ IIT Kanpur, India
 ::: {.speaker-card}
 ![](images/speakers/m-vidyasagar.jpg){.speaker-photo}
 
-### M. Vidyasagar
+### [M. Vidyasagar](https://people.iith.ac.in/m_vidyasagar/)
 
 IIT Hyderabad, India
 :::
