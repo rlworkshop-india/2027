@@ -29,7 +29,7 @@ The fourth edition of the annual Reinforcement Learning Workshop brings together
 
 ### Tutorials
 
-Risk-Sensitive Reinforcement Learning, Human Intelligence, and Robotics.
+Biological Intelligence, Robotics, and Risk-sensitive Reinforcement Learning.
 :::
 
 ::: {.rl-day .rl-break}
