@@ -10,7 +10,7 @@ pagetitle: "Reinforcement Learning Workshop 2027 (Fourth Edition)"
     <div class="rl-rule" aria-hidden="true"></div>
     <p class="rl-date">4–10 March 2027</p>
     <p class="rl-location">Faculty Hall · Indian Institute of Science (IISc)<br>Bengaluru, Karnataka, India</p>
-    <p class="rl-support">Supported by a Walmart CSR grant</p>
+    <p class="rl-support">Supported by the Walmart Centre for Tech Excellence</p>
 
     <div style="margin-top: 1.5rem;">
     <a href="https://forms.gle/DSuv6bqUEYK4Daaq7"
