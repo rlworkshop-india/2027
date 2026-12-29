@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  post-render: full-search.py
 
 website:
   title: "RL Workshop 2027"
