@@ -14,7 +14,7 @@ pagetitle: "Reinforcement Learning Workshop 2027 (Fourth Edition)"
 
     <div style="margin-top: 1.5rem;">
   <a href="https://forms.gle/DSuv6bqUEYK4Daaq7"
-     class="btn btn-light fw-bold">
+     class="btn rl-register-btn">
     Apply for Participation
   </a>
   <p style="margin-top: .5rem; font-size: .95rem; color: #d0e4ec;">
