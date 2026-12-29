@@ -10,17 +10,15 @@ pagetitle: "Reinforcement Learning Workshop 2027 (Fourth Edition)"
     <div class="rl-rule" aria-hidden="true"></div>
     <p class="rl-date">4–10 March 2027</p>
     <p class="rl-location">Faculty Hall · Indian Institute of Science (IISc)<br>Bengaluru, Karnataka, India</p>
-    <p class="rl-host">Hosted by the Department of Computer Science and Automation, IISc</p>
     <p class="rl-support">Supported by a Walmart CSR grant</p>
-    <div style="margin-top: 1.5rem;">
-  <a href="https://forms.gle/DSuv6bqUEYK4Daaq7"
-     class="btn btn-light fw-bold">
-    Apply for Participation
-  </a>
-  <p style="margin-top: .5rem; font-size: .95rem; color: #d0e4ec;">
-    Application deadline: 10 January 2027
-  </p>
-</div>
+
+    <div class="rl-cta">
+      <a href="https://forms.gle/DSuv6bqUEYK4Daaq7"
+         class="btn btn-light fw-bold">
+        Apply for Participation
+      </a>
+      <span class="rl-deadline">Deadline: 10 January 2027</span>
+    </div>
   </div>
 </section>
 ```
