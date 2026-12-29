@@ -134,3 +134,19 @@ body {
   font-size: .95rem;
   color: #e8f2f5;
 }
+
+.rl-register-btn {
+  background-color: var(--rl-teal);
+  color: #0c2438;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  padding: .55rem 1.2rem;
+  text-decoration: none;
+}
+
+.rl-register-btn:hover,
+.rl-register-btn:focus {
+  background-color: #65d5c5;
+  color: #0c2438;
+}
