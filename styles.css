@@ -104,3 +104,33 @@ body {
 @media(max-width: 850px) { .speaker-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media(max-width: 480px) { .speaker-grid { grid-template-columns: 1fr; } }
 
+/* Compact homepage banner */
+
+.rl-hero {
+  padding-block: clamp(1.8rem, 3vw, 3rem);
+}
+
+.rl-edition {
+  margin-bottom: .65rem;
+}
+
+.rl-rule {
+  margin: 1rem 0;
+}
+
+.rl-location {
+  margin-bottom: .75rem;
+}
+
+.rl-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1rem;
+  margin-top: 1rem;
+}
+
+.rl-deadline {
+  font-size: .95rem;
+  color: #e8f2f5;
+}
